@@ -1,4 +1,4 @@
-## Here you can find everything for the setup of Venv(Virtual Environment), all the packages you have to install and the command to start the training.
+## Here you can find everything for the setup of Venv(Virtual Environment), all the packages you have to install and the commands to start the training.
 
 > [!NOTE]
 > These steps are required if you clone or fork this repository.
