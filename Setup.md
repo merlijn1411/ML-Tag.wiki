@@ -21,6 +21,8 @@
 * ####  Unity: Configures the environment and runs the simulation.
 * ####  Python command prompt: Runs the ML algorithms, handles training, and saves models.
 
+Type in: ``` pip install mlagents ```
+
 ### Step 5: Installing Torch
 #### Summarize: you need to install Torch (PyTorch) when working with Unity ML-Agents because Torch is the underlying framework that ML-Agents uses to run machine learning algorithms and perform the training of neural networks. Type in: ``pip install torch torchvision torchaudio``
 
