@@ -68,4 +68,6 @@ mlagents-learn results/ppo/SR_Training_config.yaml --run-id=name
 
 #### If you have already named that folder you can just type in: ``--resume`` to start where it left off. Or you can just find the folder in results and delete the folder. Or just run a whole new one with a different id name. 
 
+#### The time scale in unity will automatically change to 20 the reason for this, is so you don't have to wait to long if you give the agent a long training session. If you want to change the time scale type in: ``` mlagents-learn --time-scale=1  results/ppo/SR_Training_config.yaml --run-id=name --force```
+
 
