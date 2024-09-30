@@ -12,7 +12,7 @@
 ### Step 3: Open the Virtual Environment and upgrade 
 #### To open the Virtual Environment you have to type in: ``venv\Scripts\activate`` . if all goes well you'll see this in your command prompt:
 ```
-(venv) c\:User\Example
+(venv) c:\User\Example
 ```
 #### Then type in: ``py -m pip install --upgrade pip`` 
 
