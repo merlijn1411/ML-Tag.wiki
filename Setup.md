@@ -7,7 +7,7 @@
 #### Because not every version of python is compatible you need to install an older version. The [3.8.0 Version](https://www.python.org/downloads/release/python-380/) Worked.
 
 ### Step 2: Installing Venv
-#### Open your explorer and find the unity project. Next open the command prompt and type in ``py -m vevn venv`` it will automatically make a folder with all the data for the Virtual Environment.
+#### Open your explorer and find the unity project. Next open the command prompt and type in ``py -m venv venv`` it will automatically make a folder with all the data for the Virtual Environment.
 
 ### Step 3: Open the Virtual Environment and upgrade 
 #### To open the Virtual Environment you have to type in: ``venv\Scripts\activate`` . if all goes well you'll see this in you command prompt:
