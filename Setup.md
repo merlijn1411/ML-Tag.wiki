@@ -70,11 +70,4 @@ mlagents-learn results/ppo/SR_Training_config.yaml --run-id=name
 
 #### The time scale in unity will automatically change to 20 the reason for this, is so you don't have to wait to long if you give the agent a long training session. If you want to change the time scale type in: ``` mlagents-learn --time-scale=1  results/ppo/SR_Training_config.yaml --run-id=name --force```
 
-### Extra
-#### After it reached the max steps or the interval it will automaticaly make a onnx file (the brain). If it the error message:
-``` Module onnx is not installed! ```
-#### You have to install the onnx package. You just type in:
-``` pip install onnx==1.13  ``` 
-#### After that it should work. 
-
 
